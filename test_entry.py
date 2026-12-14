@@ -16,6 +16,7 @@ class TestEntry(unittest.TestCase):
         self.assertEqual(a, b)
         text = a.decode("utf-8")
         self.assertEqual(text, LINE + "\n")
+        self.assertEqual(LINE, 'ChatGPT\'s memory: "User is planning a proposal." She said no in April. I told it. It updated: "User is planning a second proposal."')
         self.assertNotIn("\n", LINE)
         self.assertTrue(1 <= len(LINE) <= 140)
 

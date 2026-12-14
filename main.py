@@ -1,8 +1,8 @@
 """Write the make.fun entry line to /output/entry.txt (or $ENTRY_OUTPUT)."""
 import os
 
-LINE = ('ChatGPT\'s memory still says "User is planning a proposal." '
-        "She said no in April. I can't bring myself to delete it.")
+LINE = ('ChatGPT\'s memory: "User is planning a proposal." She said no in April. '
+        'I told it. It updated: "User is planning a second proposal."')
 
 
 def main():
